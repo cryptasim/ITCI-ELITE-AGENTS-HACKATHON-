@@ -1,0 +1,28 @@
+[2026-04-29 11:54:51] [INFO] [sova.orchestrator] ============================================================
+[2026-04-29 11:54:51] [INFO] [sova.orchestrator] SOVA AGENT — Starting Run
+[2026-04-29 11:54:51] [INFO] [sova.orchestrator] ============================================================
+[2026-04-29 11:54:52] [WARNING] [sova.db_manager] Database connection failed: connection to server at "localhost" (::1), port 5432 failed: FATAL:  role "sova_user" does not exist
+ — persistence disabled
+[2026-04-29 11:54:52] [INFO] [sova.orchestrator] Prepared 6 SO records for evaluation
+[2026-04-29 11:54:52] [WARNING] [sova.db_manager] Database connection failed: connection to server at "localhost" (::1), port 5432 failed: FATAL:  role "sova_user" does not exist
+ — persistence disabled
+[2026-04-29 11:54:52] [WARNING] [sova.db_manager] Database connection failed: connection to server at "localhost" (::1), port 5432 failed: FATAL:  role "sova_user" does not exist
+ — persistence disabled
+[2026-04-29 11:54:52] [WARNING] [sova.db_manager] Database connection failed: connection to server at "localhost" (::1), port 5432 failed: FATAL:  role "sova_user" does not exist
+ — persistence disabled
+[2026-04-29 11:54:52] [WARNING] [sova.db_manager] Database connection failed: connection to server at "localhost" (::1), port 5432 failed: FATAL:  role "sova_user" does not exist
+ — persistence disabled
+[2026-04-29 11:54:52] [INFO] [sova.orchestrator] ============================================================
+[2026-04-29 11:54:52] [INFO] [sova.orchestrator] SOVA AGENT RUN SUMMARY
+[2026-04-29 11:54:52] [INFO] [sova.orchestrator] ============================================================
+[2026-04-29 11:54:52] [INFO] [sova.orchestrator]   Run ID:             a976f334-45b7-4364-9be1-c86b77b87d93
+[2026-04-29 11:54:52] [INFO] [sova.orchestrator]   Run Timestamp:      2026-04-29 06:24:51.578114+00:00
+[2026-04-29 11:54:52] [INFO] [sova.orchestrator]   Input File:         data/so_data.xlsx
+[2026-04-29 11:54:52] [INFO] [sova.orchestrator]   SO Records:         6
+[2026-04-29 11:54:52] [INFO] [sova.orchestrator]   Rejected Rows:      1
+[2026-04-29 11:54:52] [INFO] [sova.orchestrator]   Date Exclusions:    0
+[2026-04-29 11:54:52] [INFO] [sova.orchestrator]   Exceptions Found:   13
+[2026-04-29 11:54:52] [INFO] [sova.orchestrator]   Rules Skipped:      0
+[2026-04-29 11:54:52] [INFO] [sova.orchestrator]   Output File:        output/SOVA_ValidityReport_20260429_062452.xlsx
+[2026-04-29 11:54:52] [INFO] [sova.orchestrator]   Status:             SUCCESS
+[2026-04-29 11:54:52] [INFO] [sova.orchestrator] ============================================================

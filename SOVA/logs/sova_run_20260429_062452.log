@@ -1,0 +1,24 @@
+[2026-04-29 11:54:52] [INFO] [sova.ingestion] Loading SO data from: data/so_data.xlsx
+[2026-04-29 11:54:52] [INFO] [sova.ingestion] Loaded 7 rows with 28 columns
+[2026-04-29 11:54:52] [INFO] [sova.ingestion] Columns found: ['SO ID', 'SO Number', 'Project Code', 'Customer Name', 'Status', 'SO Creation Date', 'SO Submission Date', 'Expected Billing Start Date', 'Hiring Geolocation', 'Onsite/Offshore', 'Work Location Country', 'Work Location City', 'Cluster Group', 'PSID of Hiring Manager', 'Hiring Manager Name', 'Budgetted CTC Range Currency', 'Budgetted CTC Min', 'Budgetted CTC Max', 'Description', 'Job Title', 'Primary Skill Set', 'Secondary Skill Set', 'Keywords', 'Project Role', 'Experience Range', 'Department', 'Band', 'Positions']
+[2026-04-29 11:54:52] [INFO] [sova.ingestion] All mandatory columns validated successfully
+[2026-04-29 11:54:52] [INFO] [sova.ingestion] Loading RIS data from: data/ris_data.xlsx
+[2026-04-29 11:54:52] [WARNING] [sova.ingestion] RIS data file not found: data/ris_data.xlsx — proceeding without RIS data
+[2026-04-29 11:54:52] [INFO] [sova.ingestion] Loaded cluster map: 10 rows from config/cluster_map.csv
+[2026-04-29 11:54:52] [INFO] [sova.ingestion] Loaded currency map: 12 rows from config/currency_map.csv
+[2026-04-29 11:54:52] [INFO] [sova.ingestion] Loaded geo policy: 16 rows from config/geo_policy.csv
+[2026-04-29 11:54:52] [WARNING] [sova.ingestion] Rejected 1 rows with null/empty SO ID
+[2026-04-29 11:54:52] [WARNING] [sova.ingestion] [ROW_REJECTED] SO <NULL>: Null or empty SO ID at row index 6
+[2026-04-29 11:54:52] [INFO] [sova.ingestion] SO ID validation: 6 valid, 1 rejected
+[2026-04-29 11:54:52] [INFO] [sova.normalizer] Date fields normalized to timezone-naive UTC
+[2026-04-29 11:54:52] [INFO] [sova.normalizer] Location fields standardized
+[2026-04-29 11:54:52] [INFO] [sova.normalizer] Cluster fields standardized
+[2026-04-29 11:54:52] [INFO] [sova.normalizer] Currency fields standardized
+[2026-04-29 11:54:52] [INFO] [sova.normalizer] Cluster map built: 10 entries
+[2026-04-29 11:54:52] [INFO] [sova.normalizer] Currency map built: 12 entries
+[2026-04-29 11:54:52] [INFO] [sova.normalizer] Geo policy built: 16 valid triples
+[2026-04-29 11:54:52] [INFO] [sova.rule.r3] PSID 'PSM999' not found in cluster map for SO SO005 — skipping R3
+[2026-04-29 11:54:52] [INFO] [sova.exception_builder] Exception collection complete: 13 exceptions from 6 SOs
+[2026-04-29 11:54:52] [INFO] [sova.exception_builder] Coverage check: 6 total SOs, 6 SOs with exceptions
+[2026-04-29 11:54:52] [INFO] [sova.report_writer] Report written: output/SOVA_ValidityReport_20260429_062452.xlsx (13 rows)
+[2026-04-29 11:54:52] [INFO] [sova.alert] Alert written to: output/SOVA_Alert_20260429_062452.json

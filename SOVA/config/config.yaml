@@ -1,0 +1,108 @@
+# ──────────────────────────────────────────────
+# SOVA Agent — Runtime Configuration
+# ──────────────────────────────────────────────
+# All thresholds, file paths, and behavior switches are externalized here.
+# No hardcoded values in the codebase.
+
+# ── Input File Paths ──
+inputs:
+  so_file: "data/so_data.xlsx"
+  ris_file: "data/ris_data.xlsx"
+  cluster_map: "config/cluster_map.csv"
+  currency_map: "config/currency_map.csv"
+  geo_policy: "config/geo_policy.csv"
+
+# ── Rule Configuration ──
+rules:
+  r1:
+    # Configurable: "SO Creation Date" or "SO Submission Date"
+    request_date_field: "SO Submission Date"
+    gap_threshold_days: 30
+
+  r2:
+    # No additional config — uses geo_policy.csv for valid triples
+    enabled: true
+
+  r3:
+    # No additional config — uses cluster_map.csv for PSID lookup
+    enabled: true
+    # Approved parent cluster group mappings (child → parent)
+    approved_parents: {}
+
+  r4:
+    # No additional config — uses currency_map.csv for country lookup
+    enabled: true
+
+  r5:
+    min_word_count: 50
+    specificity_unique_word_ratio: 0.4
+    placeholder_keywords:
+      - "TBD"
+      - "TBC"
+      - "N/A"
+      - "NA"
+      - "TODO"
+      - "PLACEHOLDER"
+      - "TO BE DECIDED"
+      - "TO BE CONFIRMED"
+    required_numeric_experience: true
+
+# ── Location Aliases ──
+# Maps known country aliases to their canonical ISO form
+location_aliases:
+  "INDIA": "IN"
+  "IND": "IN"
+  "UNITED STATES": "US"
+  "USA": "US"
+  "UNITED KINGDOM": "GB"
+  "UK": "GB"
+  "GERMANY": "DE"
+  "DEU": "DE"
+  "SINGAPORE": "SG"
+  "SGP": "SG"
+  "AUSTRALIA": "AU"
+  "AUS": "AU"
+  "CANADA": "CA"
+  "CAN": "CA"
+
+# ── Database Configuration ──
+# Password should come from SOVA_DB_PASSWORD environment variable
+database:
+  host: "localhost"
+  port: 5432
+  dbname: "sova_db"
+  user: "sova_user"
+  password_env_var: "SOVA_DB_PASSWORD"
+  # Alternative: direct connection string (password_env_var takes precedence)
+  # connection_string: "postgresql://sova_user:***@localhost:5432/sova_db"
+
+# ── Output Configuration ──
+output:
+  directory: "output"
+  alert_channel: "file"  # "file" or "email"
+
+# ── Alert Configuration ──
+alert:
+  # SMTP settings — only used if output.alert_channel is "email"
+  smtp:
+    host: "smtp.example.com"
+    port: 587
+    username: ""
+    password_env_var: "SOVA_SMTP_PASSWORD"
+    from_address: "sova-agent@example.com"
+    to_addresses:
+      - "rm-team@example.com"
+      - "ops-team@example.com"
+
+# ── Recommended Actions (templated strings per rule+severity) ──
+recommended_actions:
+  R1_HIGH: "Review billing timeline with RM and adjust Expected Billing Start Date or escalate to project lead."
+  R2_MEDIUM: "Verify hiring geolocation, onsite/offshore classification, and work location country alignment with geo policy."
+  R3_MEDIUM: "Confirm cluster group assignment with hiring manager. Check if PSID mapping is current."
+  R4_MEDIUM: "Verify budgeted CTC currency matches work location country. Align with finance team if currency change is needed."
+  R5_LOW: "Enhance job description with specific skills, experience requirements, and role details before publishing."
+
+# ── Logging ──
+logging:
+  level: "INFO"
+  output_dir: "logs"

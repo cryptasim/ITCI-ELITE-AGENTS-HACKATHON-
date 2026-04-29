@@ -1,0 +1,25 @@
+[2026-04-27 16:40:22] [INFO] [sova.ingestion] All mandatory columns validated successfully
+[2026-04-27 16:40:22] [ERROR] [sova.ingestion] Mandatory columns missing: ['SO Creation Date', 'Expected Billing Start Date', 'Hiring Geolocation', 'Onsite/Offshore', 'Work Location Country', 'Cluster Group', 'PSID of Hiring Manager', 'Budgetted CTC Range Currency', 'Description']
+[2026-04-27 16:40:22] [WARNING] [sova.ingestion] Rejected 1 rows with null/empty SO ID
+[2026-04-27 16:40:22] [WARNING] [sova.ingestion] [ROW_REJECTED] SO <NULL>: Null or empty SO ID at row index 3
+[2026-04-27 16:40:22] [INFO] [sova.ingestion] SO ID validation: 4 valid, 1 rejected
+[2026-04-27 16:40:22] [INFO] [sova.ingestion] SO ID validation: 3 valid, 0 rejected
+[2026-04-27 16:40:22] [WARNING] [sova.ingestion] Excluded 1 rows from R1 due to unparseable dates
+[2026-04-27 16:40:22] [WARNING] [sova.ingestion] [DATE_EXCLUDED] SO SO005: Unparseable date in 'Expected Billing Start Date' — excluded from R1
+[2026-04-27 16:40:22] [WARNING] [sova.ingestion] Excluded 1 rows from R1 due to unparseable dates
+[2026-04-27 16:40:22] [WARNING] [sova.ingestion] [DATE_EXCLUDED] SO SO005: Unparseable date in 'Expected Billing Start Date' — excluded from R1
+[2026-04-27 16:40:22] [INFO] [sova.ingestion] Loading SO data from: /private/var/folders/py/z5y72m3d62z4nygnvfn1r78m0000gn/T/pytest-of-asimkumarhansda/pytest-3/test_loads_valid_file0/test_so.xlsx
+[2026-04-27 16:40:22] [INFO] [sova.ingestion] Loaded 5 rows with 15 columns
+[2026-04-27 16:40:22] [INFO] [sova.ingestion] Columns found: ['SO ID', 'SO Number', 'Project Code', 'Customer Name', 'Status', 'SO Creation Date', 'SO Submission Date', 'Expected Billing Start Date', 'Hiring Geolocation', 'Onsite/Offshore', 'Work Location Country', 'Cluster Group', 'PSID of Hiring Manager', 'Budgetted CTC Range Currency', 'Description']
+[2026-04-27 16:40:22] [INFO] [sova.ingestion] All mandatory columns validated successfully
+[2026-04-27 16:40:22] [INFO] [sova.ingestion] Loading SO data from: /nonexistent/path.xlsx
+[2026-04-27 16:40:22] [WARNING] [sova.ingestion] [RULE_SKIPPED] Rule R3 skipped: Cluster map file not available (/nonexistent/cluster.csv): [Errno 2] No such file or directory: '/nonexistent/cluster.csv'
+[2026-04-27 16:40:22] [WARNING] [sova.ingestion] [RULE_SKIPPED] Rule R4 skipped: Currency map file not available (/nonexistent/currency.csv): [Errno 2] No such file or directory: '/nonexistent/currency.csv'
+[2026-04-27 16:40:22] [WARNING] [sova.ingestion] [RULE_SKIPPED] Rule R2 skipped: Geo policy file not available (/nonexistent/geo.csv): [Errno 2] No such file or directory: '/nonexistent/geo.csv'
+[2026-04-27 16:40:22] [INFO] [sova.report_writer] Report written: /private/var/folders/py/z5y72m3d62z4nygnvfn1r78m0000gn/T/pytest-of-asimkumarhansda/pytest-3/test_creates_output_file0/SOVA_ValidityReport_20260427_111022.xlsx (3 rows)
+[2026-04-27 16:40:22] [INFO] [sova.report_writer] Report written: /private/var/folders/py/z5y72m3d62z4nygnvfn1r78m0000gn/T/pytest-of-asimkumarhansda/pytest-3/test_sheet_name0/SOVA_ValidityReport_20260427_111022.xlsx (3 rows)
+[2026-04-27 16:40:22] [INFO] [sova.report_writer] Report written: /private/var/folders/py/z5y72m3d62z4nygnvfn1r78m0000gn/T/pytest-of-asimkumarhansda/pytest-3/test_column_order0/SOVA_ValidityReport_20260427_111022.xlsx (3 rows)
+[2026-04-27 16:40:22] [INFO] [sova.report_writer] Report written: /private/var/folders/py/z5y72m3d62z4nygnvfn1r78m0000gn/T/pytest-of-asimkumarhansda/pytest-3/test_no_blank_cells0/SOVA_ValidityReport_20260427_111022.xlsx (3 rows)
+[2026-04-27 16:40:22] [INFO] [sova.report_writer] Report written: /private/var/folders/py/z5y72m3d62z4nygnvfn1r78m0000gn/T/pytest-of-asimkumarhansda/pytest-3/test_severity_count0/SOVA_ValidityReport_20260427_111022.xlsx (3 rows)
+[2026-04-27 16:40:22] [INFO] [sova.report_writer] Report written: /private/var/folders/py/z5y72m3d62z4nygnvfn1r78m0000gn/T/pytest-of-asimkumarhansda/pytest-3/test_empty_exceptions0/SOVA_ValidityReport_20260427_111022.xlsx (0 rows)
+[2026-04-27 16:40:22] [INFO] [sova.rule.r3] PSID 'PSM999' not found in cluster map for SO SO003 — skipping R3

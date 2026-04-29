@@ -1,0 +1,35 @@
+{
+  "alert_timestamp": "2026-04-27T11:19:27.330167+00:00",
+  "run_summary": {
+    "run_id": "0a95988a-af3d-469f-916a-accc38f4b07a",
+    "run_timestamp": "2026-04-27 11:19:27.113206+00:00",
+    "input_file": "data/so_data.xlsx",
+    "total_so_evaluated": 6,
+    "total_exceptions": 13,
+    "status": "PENDING"
+  },
+  "exception_summary": {
+    "by_severity": {
+      "HIGH": 3,
+      "LOW": 6,
+      "MEDIUM": 4
+    },
+    "by_rule": {
+      "R1": 3,
+      "R5": 6,
+      "R2": 1,
+      "R4": 3
+    },
+    "high_severity_so_ids": [
+      "SO001",
+      "SO003",
+      "SO005"
+    ]
+  },
+  "output_file": "output/SOVA_ValidityReport_20260427_111927.xlsx",
+  "recommended_actions": [
+    "Review all HIGH severity exceptions immediately",
+    "Verify MEDIUM severity exceptions with respective RMs",
+    "Address LOW severity JD quality issues before next review cycle"
+  ]
+}
